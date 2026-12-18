@@ -209,7 +209,7 @@ const experience = [
   },
   {
     role: "Small Business Owner",
-    company: "Self-Employed",
+    company: "Twist & Shine",
     period: "Entrepreneurial Experience",
     detail:
       "Managed end-to-end operations, customer relations, product handling, and digital presence for an independent small business.",
@@ -254,13 +254,13 @@ const education = [
   {
     degree: "Intermediate (Pre-Medical)",
     school: "Board of Intermediate Education",
-    year: "2022 – 2024",
+    year: "2020 – 2022",
     note: "Built strong analytical and structured problem-solving skills.",
   },
   {
     degree: "Matriculation (Science)",
     school: "Board of Secondary Education",
-    year: "2020 – 2022",
+    year: "2018 – 2020",
     note: "Completed secondary school education with science subjects.",
   },
 ];
