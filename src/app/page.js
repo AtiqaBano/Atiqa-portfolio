@@ -72,6 +72,15 @@ const skillCategories = [
     ],
   },
 ];
+const softSkills = [
+  "Problem Solving",
+  "Clear Communication",
+  "Client & Stakeholder Handling",
+  "Team Collaboration",
+  "Time Management",
+  "Adaptability & Fast Learning",
+];
+
 
 const GH = ["https:", "", "github.com", "AtiqaBano"].join("/");
 const MY_GITHUB = ["https:", "", "github.com", "AtiqaBano"].join("/");
@@ -546,6 +555,31 @@ export default function Home() {
                 </motion.div>
               ))}
             </div>
+                        {/* Soft / Professional Skills */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="mt-6 rounded-2xl border border-[#C092E2]/25 bg-[#1E1A30]/80 p-6 backdrop-blur-md"
+            >
+              <h4 className="font-mono text-[15px] font-semibold text-[#D8B5F2]">
+                Professional &amp; Soft Skills
+              </h4>
+
+              <div className="mt-4 flex flex-wrap gap-2.5">
+                {softSkills.map((skill) => (
+                  <motion.span
+                    key={skill}
+                    whileHover={{ scale: 1.05, y: -2 }}
+                    transition={{ type: "spring", stiffness: 350 }}
+                    className="rounded-lg border border-[#C58DEB]/30 bg-[#26203D] px-4 py-2 text-[13.5px] font-medium text-[#F8F3FC] shadow-sm transition-colors hover:border-[#C58DEB] hover:bg-[#31294F]"
+                  >
+                    {skill}
+                  </motion.span>
+                ))}
+              </div>
+            </motion.div>
           </div>
         </div>
       </section>
