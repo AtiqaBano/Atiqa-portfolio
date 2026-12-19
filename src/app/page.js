@@ -271,15 +271,17 @@ export default function Home() {
   const handleNavClick = (e, href) => {
     e.preventDefault();
     setMenuOpen(false);
-    const target = document.querySelector(href);
-    if (target) {
-      const navbarOffset = href === "#skills" ? 88 : 40;
-      const elementPosition = target.getBoundingClientRect().top + window.scrollY;
-      window.scrollTo({
-        top: elementPosition - navbarOffset,
-        behavior: "smooth",
-      });
-    }
+    setTimeout(() => {
+      const target = document.querySelector(href);
+      if (target) {
+        const navbarOffset = href === "#skills" ? 88 : 40;
+        const elementPosition = target.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({
+          top: elementPosition - navbarOffset,
+          behavior: "smooth",
+        });
+      }
+    }, 100);
   };
 
 
@@ -555,7 +557,7 @@ export default function Home() {
                 </motion.div>
               ))}
             </div>
-                        {/* Soft / Professional Skills */}
+            {/* Soft / Professional Skills */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
