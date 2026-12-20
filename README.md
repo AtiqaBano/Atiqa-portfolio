@@ -3,7 +3,7 @@
 A dark-themed, responsive developer portfolio showcasing full-stack web applications, technical skills, work experience, and certifications.
 
 ## Live Demo
-- **Portfolio Website:** [https://atiqa-portfolio-ten.vercel.app/]
+- **Portfolio Website:** [https://atiqa-bano.vercel.app/]
 - **LinkedIn:** [Atiqa Bano](https://linkedin.com)
 - **GitHub:** [@AtiqaBano](https://github.com)
 
