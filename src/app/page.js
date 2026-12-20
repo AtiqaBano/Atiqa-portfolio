@@ -81,10 +81,8 @@ const softSkills = [
   "Adaptability & Fast Learning",
 ];
 
-
-const GH = ["https:", "", "github.com", "AtiqaBano"].join("/");
 const MY_GITHUB = ["https:", "", "github.com", "AtiqaBano"].join("/");
-const MY_LINKEDIN = ["https:", "", "https://linkedin.com", "in", "atiqa-bano-23a315387"].join("/");
+const MY_LINKEDIN = ["https:", "", "linkedin.com", "in", "atiqa-bano-23a315387"].join("/");
 
 
 const featuredProjects = [
@@ -95,7 +93,7 @@ const featuredProjects = [
     description:
       "Multi-role service booking platform for customers, providers, and admins with real-time Socket.IO notifications and wallet management.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO"],
-    github: `${GH}/Final-Hackathon-2026`,
+    github: `${MY_GITHUB}/Final-Hackathon-2026`,
     live: ["https:", "", "final-hackathon-2026-fqw9.vercel.app"].join("/"),
   },
   {
@@ -105,7 +103,7 @@ const featuredProjects = [
     description:
       "Interactive resume generator with customizable templates, cloud photo uploads via Vercel Blob, live preview, and instant PDF download.",
     tech: ["Next.js", "MongoDB", "Vercel Blob", "Tailwind CSS"],
-    github: `${GH}/Resume-builder`,
+    github: `${MY_GITHUB}/Resume-builder`,
     live: ["https:", "", "resume-builder-five-virid.vercel.app"].join("/"),
   },
   {
@@ -115,7 +113,7 @@ const featuredProjects = [
     description:
       "Inventory and business management dashboard with role-based access, stock IN/OUT tracking, low-stock alerts, and CSV exports.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    github: `${GH}/NexBuild_Invento`,
+    github: `${MY_GITHUB}/NexBuild_Invento`,
     live: ["https:", "", "nex-build-invento.vercel.app", "login"].join("/"),
   },
   {
@@ -125,7 +123,7 @@ const featuredProjects = [
     description:
       "Modern library system to organize books, track member directories, and manage issue/return workflows with MongoDB.",
     tech: ["Next.js", "JavaScript", "MongoDB", "Mongoose"],
-    github: `${GH}/Library-management`,
+    github: `${MY_GITHUB}/Library-management`,
     live: ["https:", "", "library-management-ten-gules.vercel.app"].join("/"),
   },
   {
@@ -135,7 +133,7 @@ const featuredProjects = [
     description:
       "Dark-themed restaurant web application featuring interactive menu browsing, item detail views, and a responsive shopping cart.",
     tech: ["React.js", "JavaScript", "HTML5", "CSS3"],
-    github: `${GH}/React-Presentation`,
+    github: `${MY_GITHUB}/React-Presentation`,
     live: ["https:", "", "react-presentation-d5ej.vercel.app"].join("/"),
   },
   {
@@ -145,7 +143,7 @@ const featuredProjects = [
     description:
       "Full-stack authentication and service management platform with secure registration, login workflows, and user dashboards.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    github: `${GH}/MongoDb-Assignment`,
+    github: `${MY_GITHUB}/MongoDb-Assignment`,
     live: ["https:", "", "skillnest-frontend-lac.vercel.app"].join("/"),
   },
   {
@@ -155,7 +153,7 @@ const featuredProjects = [
     description:
       "Fast, component-based service web application built during a hackathon using React and Vite.",
     tech: ["React.js", "Vite", "JavaScript", "CSS3"],
-    github: `${GH}/Mid-hackathon`,
+    github: `${MY_GITHUB}/Mid-hackathon`,
     live: ["https:", "", "mid-hackathon-amber.vercel.app"].join("/"),
   },
 ];
@@ -167,7 +165,7 @@ const additionalProjects = [
     description:
       "Interactive browser Ludo game with dice rolling, safe zones, token capture logic, and animations.",
     tech: ["JavaScript", "HTML5", "CSS3", "Bootstrap"],
-    github: `${GH}/Ludo-game`,
+    github: `${MY_GITHUB}/Ludo-game`,
     live: ["https:", "", "atiqabano.github.io", "Ludo-game"].join("/"),
   },
   {
@@ -176,7 +174,7 @@ const additionalProjects = [
     description:
       "Responsive e-commerce storefront featuring product grids, mega deals banner, and clean navigation.",
     tech: ["HTML5", "CSS3"],
-    github: `${GH}/Daraz-clone`,
+    github: `${MY_GITHUB}/Daraz-clone`,
     live: ["https:", "", "atiqabano.github.io", "Daraz-clone"].join("/"),
   },
   {
@@ -185,7 +183,7 @@ const additionalProjects = [
     description:
       "Student and admin portal interface for managing campus reports, complaints, and events.",
     tech: ["HTML5", "CSS3"],
-    github: `${GH}/Hackathon`,
+    github: `${MY_GITHUB}/Hackathon`,
     live: ["https:", "", "atiqabano.github.io", "Hackathon"].join("/"),
   },
   {
@@ -194,7 +192,7 @@ const additionalProjects = [
     description:
       "Foundational responsive web layout built during my early hackathon challenge using semantic HTML & CSS.",
     tech: ["HTML5", "CSS3"],
-    github: `${GH}/Hackathon-Task`,
+    github: `${MY_GITHUB}/Hackathon-Task`,
     live: ["https:", "", "atiqabano.github.io", "Hackathon-Task"].join("/"),
   },
 ];
